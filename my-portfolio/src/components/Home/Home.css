@@ -1,0 +1,123 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: black;
+  padding: 50px 20px;
+}
+
+/* Gradient Heading */
+.span-h1-txt {
+  font-size: 36px;
+  font-weight: bold;
+  background: linear-gradient(260deg, #DA7C25 0%, #B923E1 50%, #2575fc 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 20px;
+}
+
+/* Description */
+.home-desc {
+  font-size: 24px;
+  color: black;
+  width: 60%;
+  margin: 20px 0 0 0;
+  line-height: 1.8;
+}
+
+/* Profile Image */
+.profile-style {
+  width: 250px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 50px;
+  object-fit: cover;
+}
+
+/* Resume Button Container */
+.home-action {
+  margin-top: 60px; /* ensures space between description and button */
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Resume Button */
+.resume-action {
+  border-radius: 50px;
+  padding: 15px 55px;
+  border: 2px solid black;
+  cursor: pointer;
+  font-size: 22px;
+  transition: all 0.3s;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+}
+
+.resume-action:hover {
+  border-color: #B923E1;
+  transform: scale(1.05);
+}
+
+/* ===== Mobile Responsiveness ===== */
+@media (max-width: 900px) {
+  .profile-style {
+    width: 220px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+
+  .span-h1-txt {
+    font-size: 28px;
+    width: 90%;
+  }
+
+  .home-desc {
+    width: 90%;
+    font-size: 18px;
+    margin: 15px 0;
+    line-height: 1.6;
+  }
+
+  .home-action {
+    margin-top: 40px;
+  }
+
+  .resume-action {
+    font-size: 18px;
+    padding: 10px 30px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .profile-style {
+    width: 180px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .span-h1-txt {
+    font-size: 24px;
+  }
+
+  .home-desc {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .home-action {
+    margin-top: 30px;
+  }
+
+  .resume-action {
+    font-size: 16px;
+    padding: 8px 25px;
+  }
+}
+
+
+

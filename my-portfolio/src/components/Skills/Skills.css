@@ -1,0 +1,93 @@
+.skills {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.skills-title {
+  font-size: 36px;     /* slightly smaller for better balance */
+  font-weight: 500;
+  margin-bottom: 40px; /* reduced gap between title and grid */
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;            /* slightly reduced gap for mobile */
+  justify-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Skill Card */
+.skill-card {
+  background: #fff;
+  padding: 25px;        /* slightly smaller padding */
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+  border: 3px solid transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+  border-image: linear-gradient(260deg, #566ff9 0.36%, #B923E1 100%) 1;
+}
+
+/* Icon Styling */
+.skill-card i {
+  font-size: 60px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.skill-card:hover i {
+  border-radius: 12px;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transform: scale(1.1);
+}
+
+/* ===== Mobile Responsiveness ===== */
+@media (max-width: 768px) {
+  .skills-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .skills-grid {
+    gap: 15px;
+  }
+
+  .skill-card {
+    padding: 20px;
+  }
+
+  .skill-card i {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+  }
+
+  .skill-card {
+    padding: 15px;
+  }
+
+  .skill-card i {
+    font-size: 40px;
+  }
+}
+

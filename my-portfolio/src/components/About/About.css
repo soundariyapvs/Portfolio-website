@@ -1,0 +1,96 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 50px; /* reduced horizontal padding for smaller screens */
+  gap: 40px;          /* reduced gap between title and section */
+  min-height: 100vh;
+  width: 100%;
+}
+
+.about-title h1 {
+  font-size: 36px;       /* slightly smaller */
+  font-weight: 500;
+  margin-bottom: 30px;   /* reduced from 60px */
+  text-align: center;
+}
+
+.about-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 40px;            /* reduced gap between left and right */
+  width: 100%;
+  max-width: 1200px;
+}
+
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-left img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-right p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.6;      /* slightly reduced to fit better */
+  margin-bottom: 15px;    /* reduced margin */
+  text-align: justify;
+}
+
+.about-right p strong {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Responsive for tablets and phones */
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;             /* smaller gap for mobile */
+  }
+
+  .about-right p {
+    font-size: 18px;
+    line-height: 32px;
+  }
+
+  .about-left img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .about-title h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .about {
+    padding: 60px 20px;
+    gap: 30px;
+  }
+}
+
+
